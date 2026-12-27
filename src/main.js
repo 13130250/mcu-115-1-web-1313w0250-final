@@ -43,6 +43,20 @@ function scrollActive() {
     }
   });
 }
+const header = document.getElementById("header");
+
+function scrollHeader() {
+  if (window.scrollY >= 50) {
+    header.style.boxShadow = "rgba(0, 0, 0, 0.1) 0px 1px 6px";
+    header.style.height = "70px";
+    header.style.lineHeight = "70px";
+  } else {
+    header.style.boxShadow = "none";
+    header.style.height = "90px";
+    header.style.lineHeight = "90px";
+  }
+}
 
 window.addEventListener("scroll", scrollActive);
+window.addEventListener("scroll", scrollHeader);
 scrollActive();

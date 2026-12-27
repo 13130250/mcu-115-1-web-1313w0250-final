@@ -1,7 +1,6 @@
 #header {
   .nav-logo {
     position: relative;
-
     .nav-name {
       font-size: 30px;
       font-weight: 600;
@@ -48,6 +47,10 @@
     border-radius: 10px;
     cursor: pointer;
     transition: 0.4s;
+  }
+  .btn:hover {
+    background: rgb(0, 201, 255);
+    color: rgb(250, 250, 250);
   }
 
   .btn > i {
