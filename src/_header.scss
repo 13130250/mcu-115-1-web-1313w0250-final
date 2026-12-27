@@ -1,6 +1,4 @@
 #header {
-  top: 0;
-  z-index: 50;
   .nav-logo {
     position: relative;
 
@@ -11,15 +9,13 @@
     }
   }
 
-  .nav-menu .nav_menu_list {
+  .nav-menu,
+  .nav_menu_list {
     display: flex;
-    align-items: center;
-    gap: 48px;
-    margin: 0;
-    padding: 0;
+    align-content: flex-end;
+    flex-wrap: wrap;
     list-style: none;
   }
-
   .nav-link {
     text-decoration: none;
     color: rgb(68, 68, 68);
@@ -43,5 +39,33 @@
       border-radius: 50%;
       bottom: -15px;
     }
+  }
+  .btn {
+    font-weight: 500;
+    padding: 12px 20px;
+    background: #efefef;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+  }
+
+  .btn > i {
+    margin-left: 10px;
+    font-size: 16px;
+  }
+  .fa-regular {
+    font-weight: 400;
+    font-family: "Font Awesome 6 Free";
+    -webkit-font-smoothing: antialiased;
+    display: var(--fa-display, inline-block);
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+  }
+
+  .fa-file-pdf:before {
+    content: "\f1c1";
   }
 }
