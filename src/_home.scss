@@ -4,6 +4,9 @@
   .featured-box {
     position: relative;
     display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
     height: 100vh;
     min-height: 700px;
   }
@@ -83,4 +86,35 @@
   .icon:hover {
     color: rgb(110, 87, 224);
   }
+}
+.featured-image {
+  display: flex;
+  justify-content: right;
+  align-content: center;
+  min-height: 80vh;
+  width: 50%;
+}
+@media only screen and (max-width: 1024px) {
+  .image,
+  .image img {
+    width: 320px;
+    height: 320px;
+  }
+}
+.image {
+  margin: auto 0;
+  width: 380px;
+  height: 380px;
+  border-radius: 55% 45% 55% 45%;
+  overflow: hidden;
+  animation: imgFloat 7s ease-in-out infinite;
+}
+.image img {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+}
+img {
+  overflow-clip-margin: content-box;
+  overflow: clip;
 }
