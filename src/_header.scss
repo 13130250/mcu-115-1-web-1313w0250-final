@@ -30,7 +30,7 @@
     &::after {
       content: "";
       position: absolute;
-      left: calc(50% - 2.5px);
+      left: 50%;
       transform: translate(-50%, -50%);
       width: 5px;
       height: 5px;
