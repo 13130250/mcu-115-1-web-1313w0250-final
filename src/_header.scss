@@ -19,7 +19,7 @@
     padding: 0;
     list-style: none;
 
-    .nav-list {
+    .nav_list {
       position: relative;
 
       .nav-link {
@@ -28,22 +28,21 @@
         text-decoration: none;
         padding-inline: 15px;
         margin-inline: 20px;
+      }
 
-        &.active-link {
-          position: relative;
-          color: rgb(110, 87, 224);
-        }
+      .nav-link.active {
+        color: rgb(40, 91, 212);
+        position: relative;
 
         &::after {
           content: "";
-          position: absolute;
-          left: 50%;
-          bottom: -15px;
-          transform: translate(-50%, -50%);
           width: 5px;
           height: 5px;
-          background: rgb(110, 87, 224);
+          background-color: rgb(110, 87, 224);
           border-radius: 50%;
+          position: absolute;
+          left: calc(50% - 2.5px);
+          bottom: -8px;
         }
       }
     }
