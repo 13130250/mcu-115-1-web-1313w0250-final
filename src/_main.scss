@@ -1,10 +1,16 @@
-section {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+.section {
+  padding-block: 6em;
+}
+.top-header {
+  text-align: center;
+  margin-bottom: 5em;
 
-  main {
-    display: block;
-    unicode-bidi: isolate;
+  h1 {
+    font-weight: 600;
+    color: rgb(68, 68, 68);
+    margin-bottom: 10px;
+  }
+  span {
+    color: #999;
   }
 }
