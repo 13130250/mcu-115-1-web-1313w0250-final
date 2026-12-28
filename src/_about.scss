@@ -32,3 +32,33 @@ h3 {
   color: rgb(68, 68, 68);
   margin-bottom: 15px;
 }
+.education {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-block: 30px 70px;
+  padding-inline: 20px;
+  width: 100%;
+  border-radius: 20px;
+}
+.resume-item {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  color: rgb(68, 68, 68);
+  position: relative;
+
+  &::before {
+    box-sizing: border-box;
+    content: "";
+    position: absolute;
+    margin-top: 2px;
+    left: -8px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    background-color: rgb(110, 87, 224);
+  }
+}
