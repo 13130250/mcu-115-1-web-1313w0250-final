@@ -4,6 +4,7 @@
 @use "./about";
 @use "./skills";
 @use "./contact";
+@use "./footer";
 
 html,
 body {
@@ -39,4 +40,13 @@ nav {
   padding-inline: 9vw;
   transition: 0.3s;
   z-index: 100;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 30px;
+  background: rgb(248, 248, 248);
+  padding-block: 40px 60px;
 }
